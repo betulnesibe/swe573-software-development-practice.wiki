@@ -6,6 +6,7 @@ This page is created in order to track the effort weekly in terms of time, task,
 |-|-|-|
 | Create GitHub repository | 15 minutes | Setup |
 | Add contributors | 3 minutes | Management |
+| Research previous repositories for insight | 45 minutes | Research |
 | Edit ReadMe File | 15 minutes | Documentation |
 | Customize the issue labels of the repository | 30 minutes | Management |
 | Document the customized issue labels | 75 minutes | Documentation |
