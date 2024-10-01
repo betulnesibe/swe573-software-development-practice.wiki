@@ -9,11 +9,12 @@ This page is created in order to track the effort weekly in terms of time, task,
 | Research previous repositories for insight | 45 minutes | Research |
 | Edit ReadMe File | 15 minutes | Documentation |
 | Customize the issue labels of the repository | 30 minutes | Management |
-| Document the customized issue labels | 75 minutes | Documentation |
+| Document the customized issue labels | 60 minutes | Documentation |
 | Document effort tracking | 10 | Documentation, Management|
-| Research Git and document the findings |  | Documentation, Research |
+| Research Git and document the findings | 120 minutes | Documentation, Research |
+| Research Wikidata and document the findings | 45 minutes | Documentation, Research |
 
 
-## Summary of the week
-* summarize the weekly effort
-* determine where you are in terms of your project development
+### Summary of the week
+* summary of the weekly effort: over 6 hours of work is done.
+* current status in terms of your project development: pre-beginning
