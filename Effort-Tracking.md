@@ -10,6 +10,7 @@ This page is created in order to track the effort weekly in terms of time, task,
 | Edit ReadMe File | 15 minutes | Documentation |
 | Customize the issue labels of the repository | 30 minutes | Management |
 | Document the customized issue labels | 75 minutes | Documentation |
+| Document effort tracking | 10 | Documentation, Management|
 | Research Git and document the findings |  | Documentation, Research |
 
 
