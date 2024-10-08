@@ -57,7 +57,7 @@ _material:_ Plastic
 
 -Submission Confirmation: Users should be able to receive a confirmation message once the post is successfully submitted and goes live.
 
-*Search:
+* Search:
 
 -Searching with keywords, categories, and tags: Users should be able to search for posts using keywords (colour, material, text), characteristics (material, size, weight), and tags.
 
