@@ -1,4 +1,4 @@
-# Scenario
+# Mock-up Scenario
 
 
 # Requirements Elicitation and Analysis
