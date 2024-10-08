@@ -1,6 +1,19 @@
 # Introduction
 This page is created in order to track the effort weekly in terms of time, task, and nature of work.
 
+# Week 2 (02.10.2024-08.10.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Find an unidentified object | 15 minutes | Research |
+| Research object identification platforms | 25 minutes | Research |
+| Create a mock-up scenario | 90 minutes | Documentation, Requirements |
+| Discover possible requirements based on the mock-up scenario | 30 minutes | Documentation, Requirements |
+| Create requirements elicitation questions | 30 minutes | Documentation, Question, Requirements |
+
+### Summary of the week
+* summary of the weekly effort: over 3 hours of work is done.
+* current status in terms of your project development: beginning
+
 # Week 1 (24.09.2024-01.10.2024)
 | Task | Duration| Type of Work|
 |-|-|-|
