@@ -23,14 +23,23 @@ Thor comes to Earth after the Infinity War when the Avengers lost the battle, ca
 * Characteristics and properties Selection: There are various fields on WIT to be chosen before posting an object. He selects the following:
 
 _instance of:_ Food packaging
+
 _physical location:_ New Asgard
+
 _mass:_ Less than 25 grams
+
 _length:_ 2cm
+
 _width:_ 2cm
+
 _height:_ 0.2cm
+
 _volume:_ NA
+
 _shape:_ Round
+
 _material:_ Plastic
+
 
 * Tags and Keywords: He adds "plastic", "blue", "gambling chip", "crisp" tags.
 * Submitting: Thor submits the post and a submission confirmation message is shown on the screen letting him know the post is live and open to answers.
