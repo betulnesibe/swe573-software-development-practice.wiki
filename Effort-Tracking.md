@@ -1,6 +1,17 @@
 # Introduction
 This page is created in order to track the effort weekly in terms of time, task, and nature of work.
 
+# Week 3 (09.10.2024-15.10.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Create milestones | 30 minutes | Documentation, Research |
+| Research languages, frameworks, etc. | 120 minutes | Documentation, Research |
+| Conduct requirements specification | 60 minutes | Documentation, Requirements |
+
+### Summary of the week
+* summary of the weekly effort: over 3 hours of work is done.
+* current status in terms of your project development: Milestone 1: Requirements Engineering
+
 # Week 2 (02.10.2024-08.10.2024)
 | Task | Duration| Type of Work|
 |-|-|-|
