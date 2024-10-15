@@ -94,3 +94,7 @@ Two main relational databases are being considered for this project: PostgreSQL 
 The technology stack selection may depend on the following criteria:
 - If speed of development and ease of use are prioritized: Python with Django and PostgreSQL
 - If flexibility, scalability, and customization are prioritized and experience in industry-standard stack is desired: Java with Spring Boot and PostgreSQL
+
+# Resources for the paths
+- Python with Django: [Social media app project](https://www.youtube.com/watch?v=xSUm6iMtREA&pp=ygUacmVkZGl0IGNsb25lIHB5dGhvbiBkamFuZ28%3D)
+- Java with Spring Boot: [Reddit clone project](https://www.youtube.com/watch?v=DKlTBBuc32c&pp=ygUTcmVkZGl0IGNsb25lIHNwcmluZw%3D%3D)
