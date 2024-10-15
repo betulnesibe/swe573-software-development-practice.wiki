@@ -17,6 +17,7 @@ This section describes the functionalities that the system will support.
 1.1.3. Users must be able to update profile information, including a profile picture, bio, and tags related to their expertise.  
 1.1.4. Users must be able to delete their accounts. Their posts remain as anonymous.  
 1.1.5. Users must be able to view other users' profiles, including their posts, answers, badges, and ranks.
+1.1.6. Users must have password recovery options.
 
 ## 1.2. Posting System
 
@@ -29,6 +30,7 @@ This section describes the functionalities that the system will support.
 1.2.7. Posts must be accessible to all users, including non-registered users (view-only).  
 1.2.8. The post owner and moderators can update the status of the post.  
 1.2.9. The post owner can track the resolution status of their post and can change the status of posts as needed (e.g., “Solved” or “Under Review”).
+1.2.10. Users cannot edit their posts but can delete them.
 
 ## 1.3. Commenting and Interaction
 
@@ -36,6 +38,7 @@ This section describes the functionalities that the system will support.
 1.3.2. Users can respond to comments, following a threaded discussion format.  
 1.3.3. Users can vote on comments, questions, and posts (upvotes/downvotes).  
 1.3.4. Users can tag comments as a way of giving hints or for questions and expert answers.
+1.3.5. Users cannot edit their comments but delete them.
 
 ## 1.4. Moderation
 
@@ -50,6 +53,7 @@ This section describes the functionalities that the system will support.
 1.5.2. Users can use advanced search options to filter posts by specific attributes like material, size, or domain.  
 1.5.3. Users can search for posts using an image search API.  
 1.5.4. The system should have tag-based searching features.
+1.5.5. The system should have search result sorting options (e.g., by date, relevance, etc.)
 
 ## 1.6. Reputation System
 
@@ -60,6 +64,7 @@ This section describes the functionalities that the system will support.
 1.7.1. Users can follow other users and categories to customize their feed.  
 1.7.2. Users can see a feed containing posts, and optionally, comments from followed users or categories.  
 1.7.3. The system should have notification system to alert users of replies, votes, and post updates to their posts.
+1.7.4. Users can customize notification preferences (e.g., email, in-app notifications).
 
 ## 1.8 Data Management and Integration
 
