@@ -1,6 +1,34 @@
 # Introduction
 This page is created in order to track the effort weekly in terms of time, task, and nature of work.
 
+# Week 6 (30.10.2024-05.11.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Django training | 60 minutes | Documentation, Research |
+| Creating mock-up screens | 60 minutes | Documentation, Design|
+
+### Summary of the week
+* summary of the weekly effort: 2 hours of work is done.
+* current status in terms of your project development: Milestone 2: Design
+
+# Week 5 (23.10.2024-29.10.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Django training | 780 minutes | Documentation, Research |
+
+### Summary of the week
+* summary of the weekly effort: over 13 hours of work is done.
+* current status in terms of your project development: Milestone 1: Requirements Engineering
+
+# Week 4 (16.10.2024-22.10.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Django training | 600 minutes | Documentation, Research |
+
+### Summary of the week
+* summary of the weekly effort: over 10 hours of work is done.
+* current status in terms of your project development: Milestone 1: Requirements Engineering
+
 # Week 3 (09.10.2024-15.10.2024)
 | Task | Duration| Type of Work|
 |-|-|-|
