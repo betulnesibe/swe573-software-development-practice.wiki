@@ -1,4 +1,5 @@
 # Course: Django ile Web Geliştirme – BTK Akademi
+Course project can be found [here](https://github.com/betulnesibe/learning-projects/tree/main/btk_djangoCourse).
 
 ## 1. Introduction
 
