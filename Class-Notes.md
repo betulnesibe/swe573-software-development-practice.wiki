@@ -1,0 +1,1 @@
+This page will contain notes taken during the weekly classes.
