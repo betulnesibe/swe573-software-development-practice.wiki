@@ -10,3 +10,15 @@ This page contains project documentation.
 
 # Design
 ## [Mock-up Screens](https://www.figma.com/design/hkBb7O182a9LKa4PnE4LSB/swe573?node-id=1669-162202&t=bjGH9dialGsrcBer-1)
+## [Use Case Diagrams](https://github.com/betulnesibe/swe573-software-development-practice/wiki/_Use-Case-Diagrams)
+## [Class Diagram](https://github.com/betulnesibe/swe573-software-development-practice/wiki/_Class-Diagram)
+## [Sequence Diagrams](https://github.com/betulnesibe/swe573-software-development-practice/wiki/_Sequence-Diagrams)
+## [Data Flow Diagram](https://github.com/betulnesibe/swe573-software-development-practice/wiki/_Data-Flow-Diagram)
+## [State Transition Diagrams](https://github.com/betulnesibe/swe573-software-development-practice/wiki/_State-Transition-Diagrams)
+## [Entity Relationship Diagram](https://github.com/betulnesibe/swe573-software-development-practice/wiki/_Entity-Relationship-Diagram)
+
+# Deployment
+## [Project Status](https://github.com/betulnesibe/swe573-software-development-practice/wiki/_Project-Status)
+## [Deployment Status](https://github.com/betulnesibe/swe573-software-development-practice/wiki/_Deployment-Status)
+## [Installation Instructions](https://github.com/betulnesibe/swe573-software-development-practice/wiki/_Installation-Instructions)
+## [User Manual](https://github.com/betulnesibe/swe573-software-development-practice/wiki/_User-Manual)
