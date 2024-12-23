@@ -43,3 +43,4 @@ The outcomes of conducted researches can be found on this page.
 
 ## [Final Deliverables](https://github.com/betulnesibe/swe573-software-development-practice/wiki/Final-Deliverables)
 
+The final deliverables of the project can be found on this page.
