@@ -1,6 +1,73 @@
 # Introduction
 This page is created in order to track the effort weekly in terms of time, task, and nature of work.
 
+# Week 13 (18.12.2024-24.12.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Preparing project deliverables | 600 minutes | Documentation |
+| Revising Github | 120 minutes | Documentation |
+
+### Summary of the week
+* summary of the weekly effort: 12 hours of work is done. Project deliverables are prepared and Github is revised.
+* current status in terms of your project development: Project delivery
+
+# Week 12 (11.12.2024-17.12.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Project development | 1200 minutes | Documentation, Research |
+| Project deployment | 600 minutes | Deployment |
+
+### Summary of the week
+* summary of the weekly effort: At least 30 hours of work is done. v0.9 of the project is completed and deployed. 
+* current status in terms of your project development: Search functionality milestone, project delivery milestone.
+
+# Week 11 (04.12.2024-10.12.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Project development | 600 minutes | Development |
+
+### Summary of the week
+* summary of the weekly effort: At least 10 hours of work is done. Worked on feedbacks taken from project demonstration.
+* current status in terms of your project development: Posting functionality milestone, post interactions functionality milestone
+
+# Week 10 (27.11.2024-03.12.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Project development | 600 minutes | Development |
+
+### Summary of the week
+* summary of the weekly effort: At least 10 hours of work is done. Project reinitialized with monolithic approach. Worked on user signup and login functionalities and posting functionality
+* current status in terms of your project development: Project initialized, posting functionality milestone
+
+# Week 9 (20.11.2024-26.11.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Project development | 300 minutes | Development |
+
+### Summary of the week
+* summary of the weekly effort: At least 5 hours of work is done using React and Django for project. Worked on user signup and login functionalities. Email authentication via email verification is implemented.
+* current status in terms of your project development: Project initialized
+
+# Week 8 (13.11.2024-19.11.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Django training | 60 minutes | Documentation, Research |
+
+### Summary of the week
+* summary of the weekly effort: 2 hours of work is done.
+* current status in terms of your project development: Training on the technical stack
+
+# Week 7 (06.11.2024-12.11.2024)
+| Task | Duration| Type of Work|
+|-|-|-|
+| Django training | 120 minutes | Documentation, Research |
+
+### Summary of the week
+* summary of the weekly effort: 2 hours of work is done.
+* current status in terms of your project development: Training on the technical stack
+
+** Previous milestones was incorrectly created. From now on, they will be adhere to the new milestones.
+
 # Week 6 (30.10.2024-05.11.2024)
 | Task | Duration| Type of Work|
 |-|-|-|
