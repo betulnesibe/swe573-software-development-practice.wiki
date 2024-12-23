@@ -40,7 +40,12 @@ The outcomes of conducted researches can be found on this page.
 | Django Course | [Django Course Notes](https://github.com/betulnesibe/swe573-software-development-practice/wiki/_Django-Course-Notes) |
 
 
-
 ## [Final Deliverables](https://github.com/betulnesibe/swe573-software-development-practice/wiki/Final-Deliverables)
 
 The final deliverables of the project can be found on this page.
+
+
+## [Class Notes](https://github.com/betulnesibe/swe573-software-development-practice/wiki/Class-Notes)
+
+The notes taken during the week classes can be found on this page.
+
